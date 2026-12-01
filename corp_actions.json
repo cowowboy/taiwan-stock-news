@@ -1,15 +1,25 @@
 {
  "schema": 1,
- "generated_at": "2026-12-01T11:53:31+08:00",
+ "generated_at": "2026-12-01T19:51:05+08:00",
  "date": "2026-12-01",
  "exdiv": [
+  {
+   "date": "2026-12-02",
+   "code": "00406A",
+   "name": "主動中信台灣收益",
+   "market": "上市",
+   "kind": "息",
+   "cash": 0.138,
+   "stock_ratio": null,
+   "days_ahead": 1
+  },
   {
    "date": "2026-12-02",
    "code": "00950B",
    "name": "凱基A級公司債",
    "market": "上櫃",
    "kind": "除息",
-   "cash": null,
+   "cash": 0.063,
    "stock_ratio": null,
    "days_ahead": 1
   },
@@ -19,9 +29,29 @@
    "name": "統一ESG投等債15+",
    "market": "上櫃",
    "kind": "除息",
-   "cash": null,
+   "cash": 0.068,
    "stock_ratio": null,
    "days_ahead": 1
+  },
+  {
+   "date": "2026-12-03",
+   "code": "00946",
+   "name": "群益科技高息成長",
+   "market": "上市",
+   "kind": "息",
+   "cash": 0.058,
+   "stock_ratio": null,
+   "days_ahead": 2
+  },
+  {
+   "date": "2026-12-03",
+   "code": "00953B",
+   "name": "群益優選非投等債",
+   "market": "上市",
+   "kind": "息",
+   "cash": 0.067,
+   "stock_ratio": null,
+   "days_ahead": 2
   },
   {
    "date": "2026-12-03",
@@ -55,6 +85,36 @@
   },
   {
    "date": "2026-12-03",
+   "code": "00985B",
+   "name": "群益ESG投等債0-5",
+   "market": "上市",
+   "kind": "息",
+   "cash": 0.053,
+   "stock_ratio": null,
+   "days_ahead": 2
+  },
+  {
+   "date": "2026-12-03",
+   "code": "020038",
+   "name": "元大ESG配息N",
+   "market": "上市",
+   "kind": "息",
+   "cash": 0.491,
+   "stock_ratio": null,
+   "days_ahead": 2
+  },
+  {
+   "date": "2026-12-03",
+   "code": "1437",
+   "name": "勤益控",
+   "market": "上市",
+   "kind": "息",
+   "cash": 0.624652,
+   "stock_ratio": null,
+   "days_ahead": 2
+  },
+  {
+   "date": "2026-12-03",
    "code": "6160",
    "name": "欣技",
    "market": "上櫃",
@@ -62,6 +122,26 @@
    "cash": null,
    "stock_ratio": null,
    "days_ahead": 2
+  },
+  {
+   "date": "2026-12-04",
+   "code": "2345",
+   "name": "智邦",
+   "market": "上市",
+   "kind": "權",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 3
+  },
+  {
+   "date": "2026-12-04",
+   "code": "3701",
+   "name": "大眾控",
+   "market": "上市",
+   "kind": "息",
+   "cash": 0.199892,
+   "stock_ratio": null,
+   "days_ahead": 3
   },
   {
    "date": "2026-12-04",
@@ -74,11 +154,111 @@
    "days_ahead": 3
   },
   {
+   "date": "2026-12-04",
+   "code": "7780",
+   "name": "大研生醫*",
+   "market": "上市",
+   "kind": "息",
+   "cash": 0.141372,
+   "stock_ratio": null,
+   "days_ahead": 3
+  },
+  {
+   "date": "2026-12-07",
+   "code": "2646",
+   "name": "星宇航空",
+   "market": "上市",
+   "kind": "權",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 6
+  },
+  {
+   "date": "2026-12-08",
+   "code": "00400A",
+   "name": "主動國泰動能高息",
+   "market": "上市",
+   "kind": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 7
+  },
+  {
+   "date": "2026-12-08",
+   "code": "4414",
+   "name": "如興",
+   "market": "上市",
+   "kind": "息",
+   "cash": 0.00915,
+   "stock_ratio": null,
+   "days_ahead": 7
+  },
+  {
+   "date": "2026-12-08",
+   "code": "4912",
+   "name": "聯德控股-KY",
+   "market": "上市",
+   "kind": "息",
+   "cash": 1.0,
+   "stock_ratio": null,
+   "days_ahead": 7
+  },
+  {
+   "date": "2026-12-08",
+   "code": "6277",
+   "name": "宏正",
+   "market": "上市",
+   "kind": "息",
+   "cash": 2.3,
+   "stock_ratio": null,
+   "days_ahead": 7
+  },
+  {
+   "date": "2026-12-10",
+   "code": "00940",
+   "name": "元大台灣價值高息",
+   "market": "上市",
+   "kind": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 9
+  },
+  {
+   "date": "2026-12-10",
+   "code": "2330",
+   "name": "台積電",
+   "market": "上市",
+   "kind": "息",
+   "cash": 7.000001,
+   "stock_ratio": null,
+   "days_ahead": 9
+  },
+  {
+   "date": "2026-12-10",
+   "code": "6438",
+   "name": "迅得",
+   "market": "上市",
+   "kind": "息",
+   "cash": 3.0,
+   "stock_ratio": null,
+   "days_ahead": 9
+  },
+  {
    "date": "2026-12-10",
    "code": "6596",
    "name": "寬宏藝術",
    "market": "上櫃",
    "kind": "除權",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 9
+  },
+  {
+   "date": "2026-12-10",
+   "code": "6657",
+   "name": "華安",
+   "market": "上市",
+   "kind": "權",
    "cash": null,
    "stock_ratio": null,
    "days_ahead": 9
@@ -104,6 +284,366 @@
    "days_ahead": 9
   },
   {
+   "date": "2026-12-11",
+   "code": "2236",
+   "name": "百達-KY",
+   "market": "上市",
+   "kind": "權息",
+   "cash": 0.386678,
+   "stock_ratio": 0.02416742,
+   "days_ahead": 10
+  },
+  {
+   "date": "2026-12-11",
+   "code": "6725",
+   "name": "矽科宏晟",
+   "market": "上櫃",
+   "kind": "除權",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 10
+  },
+  {
+   "date": "2026-12-11",
+   "code": "6994",
+   "name": "富威電力",
+   "market": "上市",
+   "kind": "息",
+   "cash": 0.6067,
+   "stock_ratio": null,
+   "days_ahead": 10
+  },
+  {
+   "date": "2026-12-14",
+   "code": "00401A",
+   "name": "主動摩根台灣鑫收",
+   "market": "上市",
+   "kind": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 13
+  },
+  {
+   "date": "2026-12-15",
+   "code": "00936",
+   "name": "台新永續高息中小",
+   "market": "上市",
+   "kind": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 14
+  },
+  {
+   "date": "2026-12-15",
+   "code": "00962",
+   "name": "台新AI優息動能",
+   "market": "上市",
+   "kind": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 14
+  },
+  {
+   "date": "2026-12-15",
+   "code": "8299",
+   "name": "群聯",
+   "market": "上櫃",
+   "kind": "除息",
+   "cash": 60.47193016,
+   "stock_ratio": null,
+   "days_ahead": 14
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00404A",
+   "name": "主動聯博動能50",
+   "market": "上市",
+   "kind": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 15
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00730",
+   "name": "富邦臺灣優質高息",
+   "market": "上市",
+   "kind": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 15
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00881",
+   "name": "國泰台灣科技龍頭",
+   "market": "上市",
+   "kind": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 15
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00896",
+   "name": "中信綠能及電動車",
+   "market": "上市",
+   "kind": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 15
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00900",
+   "name": "富邦特選高股息30",
+   "market": "上市",
+   "kind": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 15
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00915",
+   "name": "凱基優選高股息30",
+   "market": "上市",
+   "kind": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 15
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00919",
+   "name": "群益台灣精選高息",
+   "market": "上市",
+   "kind": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 15
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00921",
+   "name": "兆豐龍頭等權重",
+   "market": "上市",
+   "kind": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 15
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00926",
+   "name": "凱基全球菁英55",
+   "market": "上市",
+   "kind": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 15
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00934",
+   "name": "中信成長高股息",
+   "market": "上市",
+   "kind": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 15
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00943",
+   "name": "兆豐電子高息等權",
+   "market": "上市",
+   "kind": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 15
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00944",
+   "name": "野村趨勢動能高息",
+   "market": "上市",
+   "kind": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 15
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00945B",
+   "name": "凱基美國非投等債",
+   "market": "上市",
+   "kind": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 15
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00952",
+   "name": "凱基台灣AI50",
+   "market": "上市",
+   "kind": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 15
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00961",
+   "name": "FT臺灣永續高息",
+   "market": "上市",
+   "kind": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 15
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00963",
+   "name": "中信全球高股息",
+   "market": "上市",
+   "kind": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 15
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00964",
+   "name": "中信亞太高股息",
+   "market": "上市",
+   "kind": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 15
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00971",
+   "name": "野村美國研發龍頭",
+   "market": "上市",
+   "kind": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 15
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00972",
+   "name": "野村日本動能高息",
+   "market": "上市",
+   "kind": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 15
+  },
+  {
+   "date": "2026-12-16",
+   "code": "009802",
+   "name": "富邦旗艦50",
+   "market": "上市",
+   "kind": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 15
+  },
+  {
+   "date": "2026-12-16",
+   "code": "009803",
+   "name": "玉山市值動能50",
+   "market": "上市",
+   "kind": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 15
+  },
+  {
+   "date": "2026-12-16",
+   "code": "009809",
+   "name": "富邦淨零ESG50",
+   "market": "上市",
+   "kind": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 15
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00981A",
+   "name": "主動統一台股增長",
+   "market": "上市",
+   "kind": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 15
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00981T",
+   "name": "平衡凱基雙核收息",
+   "market": "上市",
+   "kind": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 15
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00982D",
+   "name": "主動富邦動態入息",
+   "market": "上市",
+   "kind": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 15
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00983D",
+   "name": "主動富邦複合收益",
+   "market": "上市",
+   "kind": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 15
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00991B",
+   "name": "貝萊德A級公司債",
+   "market": "上市",
+   "kind": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 15
+  },
+  {
+   "date": "2026-12-16",
+   "code": "00999A",
+   "name": "主動野村臺灣高息",
+   "market": "上市",
+   "kind": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 15
+  },
+  {
+   "date": "2026-12-17",
+   "code": "01010T",
+   "name": "京城樂富R1",
+   "market": "上市",
+   "kind": "息",
+   "cash": 0.090146,
+   "stock_ratio": null,
+   "days_ahead": 16
+  },
+  {
    "date": "2026-12-17",
    "code": "6548",
    "name": "長科*",
@@ -112,6 +652,36 @@
    "cash": 0.45,
    "stock_ratio": null,
    "days_ahead": 16
+  },
+  {
+   "date": "2026-12-17",
+   "code": "8070",
+   "name": "長華*",
+   "market": "上市",
+   "kind": "息",
+   "cash": 0.8,
+   "stock_ratio": null,
+   "days_ahead": 16
+  },
+  {
+   "date": "2026-12-18",
+   "code": "00728",
+   "name": "第一金工業30",
+   "market": "上市",
+   "kind": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 17
+  },
+  {
+   "date": "2026-12-18",
+   "code": "00918",
+   "name": "大華優利高填息30",
+   "market": "上市",
+   "kind": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 17
   },
   {
    "date": "2026-12-18",
@@ -124,6 +694,36 @@
    "days_ahead": 17
   },
   {
+   "date": "2026-12-21",
+   "code": "00713",
+   "name": "元大台灣高息低波",
+   "market": "上市",
+   "kind": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 20
+  },
+  {
+   "date": "2026-12-21",
+   "code": "1817",
+   "name": "凱撒衛",
+   "market": "上市",
+   "kind": "息",
+   "cash": 1.8,
+   "stock_ratio": null,
+   "days_ahead": 20
+  },
+  {
+   "date": "2026-12-23",
+   "code": "00907",
+   "name": "永豐優息存股",
+   "market": "上市",
+   "kind": "息",
+   "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 22
+  },
+  {
    "date": "2026-12-29",
    "code": "6488",
    "name": "環球晶",
@@ -132,6 +732,16 @@
    "cash": 6.0,
    "stock_ratio": null,
    "days_ahead": 28
+  },
+  {
+   "date": "2026-12-30",
+   "code": "1707",
+   "name": "葡萄王",
+   "market": "上市",
+   "kind": "息",
+   "cash": 1.9,
+   "stock_ratio": null,
+   "days_ahead": 29
   },
   {
    "date": "2027-01-05",
@@ -3320,6 +3930,29 @@
    "_key": "2732|2026-11-27|公告本公司辦理庫藏股註銷減資變更登記完成"
   },
   {
+   "kind": "split",
+   "code": "6870",
+   "name": "騰雲",
+   "market": "上櫃",
+   "subject": "公告本公司股票面額由「新台幣10元」變更為「新台幣2.5元」 公告期間：115年11月30日至115年2月27日",
+   "clause": "第53款",
+   "fact_date": "2026-11-04",
+   "announce_date": "2026-11-30",
+   "last_trade": "2026-12-16",
+   "halt_start": "2026-12-17",
+   "halt_end": "2026-12-25",
+   "base_date": "2026-12-25",
+   "resume": "2026-11-28",
+   "par_before": 10.0,
+   "par_after": 2.5,
+   "price_divisor": 4,
+   "provisional": false,
+   "halt_source": "公告",
+   "halt_weekdays": 7,
+   "days_ahead": -3,
+   "_key": "6870|2026-11-04|公告本公司股票面額由「新台幣10元」變更為「新台幣2.5元」公告期間：115年1"
+  },
+  {
    "kind": "reduce",
    "code": "1726",
    "name": "永記",
@@ -3413,6 +4046,29 @@
   },
   {
    "kind": "reduce",
+   "code": "3490",
+   "name": "單井",
+   "market": "上櫃",
+   "subject": "代重要子公司單井精密工業(昆山)有限公司公告 董事會決議現金減資",
+   "clause": "第11款",
+   "fact_date": "2026-11-30",
+   "announce_date": "2026-11-30",
+   "last_trade": null,
+   "halt_start": null,
+   "halt_end": null,
+   "base_date": null,
+   "resume": null,
+   "par_before": null,
+   "par_after": null,
+   "price_divisor": null,
+   "provisional": false,
+   "halt_source": null,
+   "halt_weekdays": null,
+   "days_ahead": null,
+   "_key": "3490|2026-11-30|代重要子公司單井精密工業(昆山)有限公司公告董事會決議現金減資"
+  },
+  {
+   "kind": "reduce",
    "code": "4566",
    "name": "時碩工業",
    "market": "上市",
@@ -3436,6 +4092,52 @@
   },
   {
    "kind": "reduce",
+   "code": "4568",
+   "name": "科際精密",
+   "market": "上櫃",
+   "subject": "公告本公司註銷限制員工權利新股減資變更登記完成",
+   "clause": "第36款",
+   "fact_date": "2026-11-30",
+   "announce_date": "2026-11-30",
+   "last_trade": null,
+   "halt_start": null,
+   "halt_end": null,
+   "base_date": null,
+   "resume": null,
+   "par_before": null,
+   "par_after": null,
+   "price_divisor": null,
+   "provisional": false,
+   "halt_source": null,
+   "halt_weekdays": null,
+   "days_ahead": null,
+   "_key": "4568|2026-11-30|公告本公司註銷限制員工權利新股減資變更登記完成"
+  },
+  {
+   "kind": "reduce",
+   "code": "6021",
+   "name": "美好證",
+   "market": "上櫃",
+   "subject": "公告本公司辦理庫藏股註銷減資變更登記完成",
+   "clause": "第36款",
+   "fact_date": "2026-11-30",
+   "announce_date": "2026-11-30",
+   "last_trade": null,
+   "halt_start": null,
+   "halt_end": null,
+   "base_date": null,
+   "resume": null,
+   "par_before": null,
+   "par_after": null,
+   "price_divisor": null,
+   "provisional": false,
+   "halt_source": null,
+   "halt_weekdays": null,
+   "days_ahead": null,
+   "_key": "6021|2026-11-30|公告本公司辦理庫藏股註銷減資變更登記完成"
+  },
+  {
+   "kind": "reduce",
    "code": "6215",
    "name": "和椿",
    "market": "上市",
@@ -3456,6 +4158,29 @@
    "halt_weekdays": null,
    "days_ahead": null,
    "_key": "6215|2026-11-30|本公司收回已發行之限制員工權利新股註銷減資變更登記完成"
+  },
+  {
+   "kind": "reduce",
+   "code": "6716",
+   "name": "應廣",
+   "market": "上櫃",
+   "subject": "公告本公司註銷限制員工權利新股減資變更登記完成",
+   "clause": "第36款",
+   "fact_date": "2026-11-30",
+   "announce_date": "2026-11-30",
+   "last_trade": null,
+   "halt_start": null,
+   "halt_end": null,
+   "base_date": null,
+   "resume": null,
+   "par_before": null,
+   "par_after": null,
+   "price_divisor": null,
+   "provisional": false,
+   "halt_source": null,
+   "halt_weekdays": null,
+   "days_ahead": null,
+   "_key": "6716|2026-11-30|公告本公司註銷限制員工權利新股減資變更登記完成"
   },
   {
    "kind": "reduce",
@@ -3525,6 +4250,52 @@
    "halt_weekdays": null,
    "days_ahead": null,
    "_key": "9933|2026-11-30|公告本公司註銷限制員工權利新股辦理減資變更登記完成"
+  },
+  {
+   "kind": "split",
+   "code": "6870",
+   "name": "騰雲",
+   "market": "上櫃",
+   "subject": "公告本公司董事會決議通過股票面額變更之 換發股票作業計畫",
+   "clause": "第36款",
+   "fact_date": "2026-11-30",
+   "announce_date": "2026-11-30",
+   "last_trade": "2026-12-16",
+   "halt_start": "2026-12-17",
+   "halt_end": "2026-12-25",
+   "base_date": "2026-12-25",
+   "resume": "2026-12-28",
+   "par_before": null,
+   "par_after": null,
+   "price_divisor": null,
+   "provisional": false,
+   "halt_source": "公告",
+   "halt_weekdays": 7,
+   "days_ahead": 27,
+   "_key": "6870|2026-11-30|公告本公司董事會決議通過股票面額變更之換發股票作業計畫"
+  },
+  {
+   "kind": "split",
+   "code": "6870",
+   "name": "騰雲",
+   "market": "上櫃",
+   "subject": "公告本公司董事會決議通過股票面額變更之 換發股票基準日",
+   "clause": "第11款",
+   "fact_date": "2026-11-30",
+   "announce_date": "2026-11-30",
+   "last_trade": "2026-12-16",
+   "halt_start": "2026-12-17",
+   "halt_end": "2026-12-25",
+   "base_date": "2026-12-25",
+   "resume": "2026-12-28",
+   "par_before": 10.0,
+   "par_after": 2.5,
+   "price_divisor": null,
+   "provisional": false,
+   "halt_source": "公告",
+   "halt_weekdays": 7,
+   "days_ahead": 27,
+   "_key": "6870|2026-11-30|公告本公司董事會決議通過股票面額變更之換發股票基準日"
   }
  ]
 }
