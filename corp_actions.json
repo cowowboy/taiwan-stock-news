@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-04T06:06:51+08:00",
+ "generated_at": "2026-12-04T19:32:14+08:00",
  "date": "2026-12-04",
  "exdiv": [
   {
@@ -885,6 +885,16 @@
   },
   {
    "date": "2026-12-17",
+   "code": "6021",
+   "name": "美好證",
+   "market": "上櫃",
+   "kind": "除息",
+   "cash": 1.01209612,
+   "stock_ratio": null,
+   "days_ahead": 13
+  },
+  {
+   "date": "2026-12-17",
    "code": "6548",
    "name": "長科*",
    "market": "上櫃",
@@ -1070,6 +1080,16 @@
    "market": "上櫃",
    "kind": "除息",
    "cash": null,
+   "stock_ratio": null,
+   "days_ahead": 19
+  },
+  {
+   "date": "2026-12-23",
+   "code": "6121",
+   "name": "新普",
+   "market": "上櫃",
+   "kind": "除息",
+   "cash": 11.28,
    "stock_ratio": null,
    "days_ahead": 19
   },
@@ -4350,6 +4370,29 @@
   },
   {
    "kind": "reduce",
+   "code": "6739",
+   "name": "竹陞科技",
+   "market": "上櫃",
+   "subject": "公告本公司辦理庫藏股註銷減資變更登記完成",
+   "clause": "第36款",
+   "fact_date": "2026-11-30",
+   "announce_date": "2026-12-03",
+   "last_trade": null,
+   "halt_start": null,
+   "halt_end": null,
+   "base_date": null,
+   "resume": null,
+   "par_before": null,
+   "par_after": null,
+   "price_divisor": null,
+   "provisional": false,
+   "halt_source": null,
+   "halt_weekdays": null,
+   "days_ahead": null,
+   "_key": "6739|2026-11-30|公告本公司辦理庫藏股註銷減資變更登記完成"
+  },
+  {
+   "kind": "reduce",
    "code": "8291",
    "name": "尚茂",
    "market": "上櫃",
@@ -4701,7 +4744,7 @@
    "subject": "公告本公司股票面額由「新台幣10元」變更為「新台幣2.5元」， 公告期間：115年12月01日至116年02月28日。",
    "clause": "第53款",
    "fact_date": "2026-11-04",
-   "announce_date": "2026-12-02",
+   "announce_date": "2026-12-03",
    "last_trade": "2026-12-16",
    "halt_start": "2026-12-17",
    "halt_end": "2026-12-25",
@@ -4715,6 +4758,52 @@
    "halt_weekdays": 7,
    "days_ahead": 24,
    "_key": "6870|2026-11-04|公告本公司股票面額由「新台幣10元」變更為「新台幣2.5元」，公告期間：115年"
+  },
+  {
+   "kind": "reduce",
+   "code": "4804",
+   "name": "大略-KY",
+   "market": "上櫃",
+   "subject": "公告本公司訂定減資基準日及減資換發股票基準日等相關事宜",
+   "clause": "第11款",
+   "fact_date": "2026-12-03",
+   "announce_date": "2026-12-03",
+   "last_trade": "2026-12-29",
+   "halt_start": "2026-12-30",
+   "halt_end": "2027-01-10",
+   "base_date": "2027-01-08",
+   "resume": "2027-01-11",
+   "par_before": null,
+   "par_after": null,
+   "price_divisor": null,
+   "provisional": true,
+   "halt_source": "推算",
+   "halt_weekdays": 8,
+   "days_ahead": 38,
+   "_key": "4804|2026-12-03|公告本公司訂定減資基準日及減資換發股票基準日等相關事宜"
+  },
+  {
+   "kind": "reduce",
+   "code": "4804",
+   "name": "大略-KY",
+   "market": "上櫃",
+   "subject": "公告本公司通過預計減資換發股票作業計畫",
+   "clause": "第36款",
+   "fact_date": "2026-12-03",
+   "announce_date": "2026-12-03",
+   "last_trade": "2026-12-29",
+   "halt_start": "2026-12-30",
+   "halt_end": "2027-01-10",
+   "base_date": "2027-01-08",
+   "resume": "2027-01-11",
+   "par_before": null,
+   "par_after": null,
+   "price_divisor": null,
+   "provisional": true,
+   "halt_source": "推算",
+   "halt_weekdays": 8,
+   "days_ahead": 38,
+   "_key": "4804|2026-12-03|公告本公司通過預計減資換發股票作業計畫"
   }
  ]
 }
