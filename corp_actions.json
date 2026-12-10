@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-10T12:11:19+08:00",
+ "generated_at": "2026-12-10T19:16:59+08:00",
  "date": "2026-12-10",
  "exdiv": [
   {
@@ -39,7 +39,7 @@
    "name": "主動摩根台灣鑫收",
    "market": "上市",
    "kind": "息",
-   "cash": null,
+   "cash": 0.133,
    "stock_ratio": null,
    "days_ahead": 4
   },
@@ -469,7 +469,7 @@
    "name": "兆豐US優選投等債",
    "market": "上櫃",
    "kind": "除息",
-   "cash": null,
+   "cash": 0.066,
    "stock_ratio": null,
    "days_ahead": 6
   },
@@ -1070,6 +1070,16 @@
    "market": "上市",
    "kind": "息",
    "cash": 1.9,
+   "stock_ratio": null,
+   "days_ahead": 20
+  },
+  {
+   "date": "2026-12-30",
+   "code": "7631",
+   "name": "聚賢研發-創",
+   "market": "上市",
+   "kind": "息",
+   "cash": 1.986552,
    "stock_ratio": null,
    "days_ahead": 20
   },
@@ -3640,6 +3650,29 @@
   },
   {
    "kind": "reduce",
+   "code": "6576",
+   "name": "逸達",
+   "market": "上櫃",
+   "subject": "公告本公司註銷限制員工權利新股減資變更登記完成",
+   "clause": "第36款",
+   "fact_date": "2026-12-09",
+   "announce_date": "2026-12-09",
+   "last_trade": null,
+   "halt_start": null,
+   "halt_end": null,
+   "base_date": null,
+   "resume": null,
+   "par_before": null,
+   "par_after": null,
+   "price_divisor": null,
+   "provisional": false,
+   "halt_source": null,
+   "halt_weekdays": null,
+   "days_ahead": null,
+   "_key": "6576|2026-12-09|公告本公司註銷限制員工權利新股減資變更登記完成"
+  },
+  {
+   "kind": "reduce",
    "code": "6589",
    "name": "台康生技",
    "market": "上市",
@@ -3738,7 +3771,7 @@
    "subject": "公告本公司股票面額由「新台幣10元」變更為「新台幣2.5元」， 公告期間：115年12月01日至116年02月28日。",
    "clause": "第53款",
    "fact_date": "2026-11-04",
-   "announce_date": "2026-12-08",
+   "announce_date": "2026-12-09",
    "last_trade": "2026-12-16",
    "halt_start": "2026-12-17",
    "halt_end": "2026-12-25",
