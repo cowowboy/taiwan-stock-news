@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-18T02:27:39+08:00",
+ "generated_at": "2026-12-18T10:19:57+08:00",
  "date": "2026-12-18",
  "exdiv": [
   {
@@ -392,6 +392,16 @@
    "cash": null,
    "stock_ratio": null,
    "days_ahead": 17
+  },
+  {
+   "date": "2027-01-05",
+   "code": "2454",
+   "name": "聯發科",
+   "market": "上市",
+   "kind": "息",
+   "cash": 24.5,
+   "stock_ratio": null,
+   "days_ahead": 18
   },
   {
    "date": "2027-01-05",
@@ -2284,6 +2294,52 @@
    "halt_weekdays": null,
    "days_ahead": null,
    "_key": "7757|2026-12-16|公告本公司董事會決議註銷庫藏股暨訂定減資基準日"
+  },
+  {
+   "kind": "reduce",
+   "code": "1342",
+   "name": "八貫",
+   "market": "上市",
+   "subject": "公告本公司董事會決議辦理限制員工權利新股收回註銷減資事宜",
+   "clause": "第11款",
+   "fact_date": "2026-12-17",
+   "announce_date": "2026-12-17",
+   "last_trade": null,
+   "halt_start": null,
+   "halt_end": null,
+   "base_date": null,
+   "resume": null,
+   "par_before": null,
+   "par_after": null,
+   "price_divisor": null,
+   "provisional": false,
+   "halt_source": null,
+   "halt_weekdays": null,
+   "days_ahead": null,
+   "_key": "1342|2026-12-17|公告本公司董事會決議辦理限制員工權利新股收回註銷減資事宜"
+  },
+  {
+   "kind": "reduce",
+   "code": "3356",
+   "name": "奇偶",
+   "market": "上市",
+   "subject": "公告董事會決議限制員工權利新股註銷之減資基準日",
+   "clause": "第11款",
+   "fact_date": "2026-12-17",
+   "announce_date": "2026-12-17",
+   "last_trade": null,
+   "halt_start": null,
+   "halt_end": null,
+   "base_date": "2026-12-17",
+   "resume": null,
+   "par_before": null,
+   "par_after": null,
+   "price_divisor": null,
+   "provisional": false,
+   "halt_source": null,
+   "halt_weekdays": null,
+   "days_ahead": null,
+   "_key": "3356|2026-12-17|公告董事會決議限制員工權利新股註銷之減資基準日"
   },
   {
    "kind": "split",
